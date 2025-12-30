@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  height: 100%;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid red;
+}
+.vung-btn {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid blue;
+  width: 40%;
+  height: 40%;
+}
+.result {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid red;
+  flex: 6 1 0;
+}
+.vung-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid red;
+  flex: 2 1 0;
+}
+.vung-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid red;
+  flex: 2 1 0;
+}
+.btn-1, .btn-2 {
+  width: 15%;
+  height: 50%;
+}
+@media screen and (max-width: 410px) {
+  .vung-btn {
+    width: 70%;
+    height: 75%;
+  }
+  .btn-1, .btn-2 {
+    width: 30%;
+    font-size: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+  }
+}
